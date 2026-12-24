@@ -1,0 +1,16 @@
+{
+  "package": "easytier",
+  "catalog_package": "EasyTier",
+  "version": "2.7.2-1",
+  "tag": "easytier-2.7.2-1",
+  "ci_sha": "70151f3874df7ecc20aba441360bb8e72c708930",
+  "artifact_sha": "70151f3874df7ecc20aba441360bb8e72c708930",
+  "ci_head": "70151f3874df7ecc20aba441360bb8e72c708930",
+  "prerelease": true,
+  "make_latest": false,
+  "ci_workflow": "synology-packages-ci",
+  "primary_spk": "EasyTier_apollolake-7.3_2.7.2-1.spk",
+  "extra_assets": [
+    "EasyTier_kvmx64-7.3_2.7.2-1.spk"
+  ]
+}
