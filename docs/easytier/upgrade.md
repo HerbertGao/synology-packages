@@ -1,6 +1,6 @@
 # EasyTier 升级与配置保留
 
-本 overlay 套件在 DSM 7.3 / `apollolake` 上打包官方 GitHub Release **v2.7.0** `easytier-linux-x86_64` zip，套件名为 **EasyTier**（与 `@appdata/EasyTier` 路径一致，便于就地升级）。
+本 overlay 套件在 DSM 7.3 / `apollolake` 上打包官方 GitHub Release **v2.7.2** `easytier-linux-x86_64` zip，套件名为 **EasyTier**（与 `@appdata/EasyTier` 路径一致，便于就地升级）。
 
 ## 配置路径
 
