@@ -24,7 +24,7 @@
     },
     {
       "package": "EasyTier",
-      "version": "2.7.0-10",
+      "version": "2.7.2-1",
       "dname": "EasyTier",
       "desc": "EasyTier mesh VPN (official upstream linux x86_64 binaries). Private overlay build (not SynoCommunity official).",
       "maintainer": "EasyTier",
@@ -39,10 +39,10 @@
         "https://herbertgao.com/synology-packages/icons/easytier_72.png",
         "https://herbertgao.com/synology-packages/icons/easytier_256.png"
       ],
-      "link": "https://github.com/HerbertGao/synology-packages/releases/download/easytier-2.7.0-10/EasyTier_apollolake-7.3_2.7.0-10.spk",
-      "md5": "55a4dd1daaa3911badd8fbd2263d9b95",
-      "sha256": "78b1379f52e2f247789a5fed58887fdbcf742f03c3c37ea771e94fbda950da24",
-      "size": 29870080
+      "link": "https://github.com/HerbertGao/synology-packages/releases/download/easytier-2.7.2-1/EasyTier_apollolake-7.3_2.7.2-1.spk",
+      "md5": "30579b16a172e670bd444c09b78dc03c",
+      "sha256": "63aee808a8f823b615c56887aaf119edba88bd6a031264161ac875cd643e2d9a",
+      "size": 32706560
     }
   ]
 }
