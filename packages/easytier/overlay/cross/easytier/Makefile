@@ -1,5 +1,5 @@
 PKG_NAME = easytier
-PKG_VERS = 2.7.0
+PKG_VERS = 2.7.2
 PKG_EXT = zip
 # spksrc downloads $(PKG_DIST_SITE)/$(PKG_DIST_NAME); PKG_DIST_FILE only names the local cache file.
 PKG_DIST_NAME = easytier-linux-x86_64-v$(PKG_VERS).$(PKG_EXT)
